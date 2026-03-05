@@ -130,12 +130,12 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 
 ## 📦 Batch & Multi-Source
 
-</div>
 
 | Endpoint | Description |
 |---|---|
 | `GET /api/batch` | Fetch up to **50 users** in one request — auto-deduplicates |
 | `GET /api/avatar/:identifier` | **Auto-detect** Discord ID or GitHub username — falls back gracefully |
+</div>
 
 <div align="center">
 
@@ -208,8 +208,6 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 
 ## 🐙 GitHub Endpoints
 
-</div>
-
 | Endpoint | Description |
 |---|---|
 | `GET /api/github/{username}` | User profile — name, bio, followers, repos, location |
@@ -223,6 +221,7 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 |---|---|---|
 | `limit` | `1–100` | `30` |
 | `sort` | `updated` `created` `pushed` `full_name` | `updated` |
+</div>
 
 <details>
 <summary><b>📋 Example Response — <code>GET /api/github/YellowGregs</code></b></summary>
@@ -252,13 +251,14 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 
 ## 📊 Status & Embeds
 
-</div>
 
 | Endpoint | Description |
 |---|---|
 | `GET /api/status` | Overall API health + uptime |
 | `GET /api/status/services` | Per-service status with response times |
 | `GET /api/status/embed` | Live SVG badge — embed anywhere |
+
+</div>
 
 <div align="center">
 
@@ -356,11 +356,9 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 
 ## ☁️ Deploy Your Own
 
-</div>
 
 Click below to clone and deploy your own instance to Vercel in one click:
 
-<div align="center">
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/SaeedX302/Discord-pfp-api)
 
