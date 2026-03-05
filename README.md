@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7bbfe8,100:c4aee0&height=200&section=header&text=AvatarCyan%20API&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Discord%20%26%20GitHub%20Profile%20Picture%20API&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=c4aee0&text=TSun%20Dicordd%20Api&fontColor=ffffff&fontSize=52&fontAlignY=34&animation=fadeIn&desc=Discord%20And%20Github%20Avatar%20Api&descAlignY=54&descSize=18&strokeWidth=1"/>
 
 <br/>
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/AdvanceFTeam/PFP-API)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/SaeedX302/Discord-pfp-api)
 &nbsp;
 ![Version](https://img.shields.io/badge/version-3.1.0-7bbfe8?style=for-the-badge&labelColor=1a2030&logo=semver&logoColor=white)
 ![License](https://img.shields.io/badge/license-Free%20To%20Use-c4aee0?style=for-the-badge&labelColor=1a2030)
@@ -38,10 +38,10 @@ A **free, no-auth, production-ready** REST API for fetching Discord and GitHub p
 
 **Base URL:**
 ```
-https://avatar-cyan.vercel.app
+http://discord.tsunstudio.pw/
 ```
 
-**Test it live →** [`GET /api`](https://avatar-cyan.vercel.app/api)
+**Test it live →** [`GET /api`](http://discord.tsunstudio.pw/api)
 
 ---
 
@@ -132,14 +132,15 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 
 </div>
 
-<div align="center">
-
 | Endpoint | Description |
 |---|---|
 | `GET /api/batch` | Fetch up to **50 users** in one request — auto-deduplicates |
 | `GET /api/avatar/:identifier` | **Auto-detect** Discord ID or GitHub username — falls back gracefully |
 
+<div align="center">
+
 ### Batch — Separator Formats
+</div>
 
 ```
 # Pipe (recommended)
@@ -151,8 +152,10 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 # Semicolon
 /api/batch?ids=123;456;789
 ```
+<div align="center">
 
 ### Multi-Source — Source Forcing
+</div>
 
 ```
 # Auto-detect
@@ -209,10 +212,10 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 
 | Endpoint | Description |
 |---|---|
-| `GET /api/github/:username` | User profile — name, bio, followers, repos, location |
-| `GET /api/github/:username/pfp` | GitHub avatar image stream |
-| `GET /api/github/:username/repos` | Public repositories list |
-| `GET /api/github/:username/gists` | Public gists list |
+| `GET /api/github/{username}` | User profile — name, bio, followers, repos, location |
+| `GET /api/github/{username}/pfp` | GitHub avatar image stream |
+| `GET /api/github/{username}/repos` | Public repositories list |
+| `GET /api/github/{username}/gists` | Public gists list |
 
 ### Query Parameters
 
@@ -257,11 +260,16 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 | `GET /api/status/services` | Per-service status with response times |
 | `GET /api/status/embed` | Live SVG badge — embed anywhere |
 
-### Embed in Your README
+<div align="center">
 
-```md
-![API Status](https://avatar-cyan.vercel.app/api/status/embed?theme=dark&label=AvatarCyan)
-```
+### Embed in Your README
+</div>
+<div align="center">
+
+![API Status](https://discord.tsunstudio.pw//api/status/embed?theme=dark&label=TSun%20Discord%20API)``
+</div>
+
+<div align="center">
 
 ### Embed Customization
 
@@ -274,6 +282,7 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 | `rounded` | `true` `false` | `rounded=true` |
 | `border` | `true` `false` | `border=true` |
 | `width` / `height` | any px | `width=300&height=80` |
+</div>
 
 <details>
 <summary><b>📋 Example Response — <code>GET /api/status</code></b></summary>
@@ -308,8 +317,6 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 
 ## 📋 Full Endpoint Reference
 
-</div>
-
 <details>
 <summary><b>Click to expand all endpoints</b></summary>
 
@@ -331,16 +338,17 @@ GET /api/pfp/773952016036790272/image?size=1024&format=webp
 | `/api/batch` | `GET` | Up to 50 users at once |
 | `/api/avatar/:identifier` | `GET` | Discord + GitHub auto-detect |
 | **— GitHub —** | | |
-| `/api/github/:username` | `GET` | GitHub user profile |
-| `/api/github/:username/pfp` | `GET` | GitHub avatar |
-| `/api/github/:username/repos` | `GET` | Public repos |
-| `/api/github/:username/gists` | `GET` | Public gists |
+| `/api/github/{username}` | `GET` | GitHub user profile |
+| `/api/github/{username}/pfp` | `GET` | GitHub avatar |
+| `/api/github/{username}/repos` | `GET` | Public repos |
+| `/api/github/{username}/gists` | `GET` | Public gists |
 | **— Status —** | | |
 | `/api/status` | `GET` | Overall API health |
 | `/api/status/services` | `GET` | Per-service status |
 | `/api/status/embed` | `GET` | Live SVG status badge |
 
 </details>
+</div>
 
 ---
 
@@ -354,7 +362,7 @@ Click below to clone and deploy your own instance to Vercel in one click:
 
 <div align="center">
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/AdvanceFTeam/PFP-API)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/SaeedX302/Discord-pfp-api)
 
 </div>
 
