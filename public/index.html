@@ -3,31 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TSun API — Documentation</title>
+  <meta name="theme-color" content="#050505" />
+  <title>TSun API — Premium Discord & GitHub Avatar Service</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <!-- TSun ClayMade: Nunito (rounded, tactile, embossed feel) + JetBrains Mono -->
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/style.css" />
 </head>
 <body>
 
-  <!-- ── NOISE OVERLAY ── -->
-  <div class="noise"></div>
+  <!-- ── MESH GRADIENT + GRID OVERLAY ── -->
+  <div class="mesh-gradient"></div>
+  <div class="grid-overlay"></div>
 
   <!-- ── HERO ── -->
   <header class="hero">
-    <div class="hero__glow hero__glow--1"></div>
-    <div class="hero__glow hero__glow--2"></div>
     <nav class="nav container">
       <div class="nav__logo">
-        <span class="logo-dot"></span>
-        TSun <span class="logo-tag">API</span>
+        TSun <span class="logo-accent">API</span>
       </div>
       <div class="nav__badges">
         <span class="badge badge--version">v3.1.0</span>
         <span class="badge badge--status" id="global-status">
-          <span class="status-dot"></span> Checking…
+          <span class="status-dot"></span> <span class="status-text">Checking…</span>
         </span>
       </div>
     </nav>
@@ -36,7 +34,7 @@
       <p class="hero__eyebrow">REST API</p>
       <h1 class="hero__title">
         Discord &amp; GitHub<br/>
-        <span class="gradient-text">Avatar API</span>
+        <span>Avatar API</span>
       </h1>
       <p class="hero__sub">
         Fetch avatars, banners, badges, repos and more — blazing fast, cached, and production-ready.
@@ -48,8 +46,8 @@
         <span class="pill">WebP auto-detect</span>
       </div>
       <div class="hero__actions">
-        <a href="#endpoints" class="btn btn--primary">🎨 Explore Endpoints</a>
-        <a href="/api" class="btn btn--ghost" target="_blank">Raw JSON ↗</a>
+        <a href="#endpoints" class="btn btn--primary">Explore Endpoints</a>
+        <a href="/api" class="btn btn--ghost" target="_blank">Raw JSON</a>
       </div>
     </div>
   </header>
